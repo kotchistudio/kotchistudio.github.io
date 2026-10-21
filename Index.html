@@ -1,2 +1,99 @@
-<h1>Mon Portfolio</h1>
-<p>Bienvenue sur mon tout nouveau site !</p>
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Portfolio — Inspiré par Midi:Quinze</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- EN-TÊTE FIXE -->
+    <header class="header">
+        <div class="logo">VOTRE NOM.</div>
+        <nav class="nav">
+            <a href="#projets">Projets</a>
+            <a href="#about">À propos</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- HERO / PRESENTATION Brutaliste -->
+        <section class="hero">
+            <h1>Développeur Front-End & Designer web basé en France.</h1>
+            <p class="subtitle">Je conçois des sites épurés, rapides et axés sur l'expérience utilisateur.</p>
+        </section>
+
+        <hr class="divider">
+
+        <!-- GRILLE DE PROJETS -->
+        <section id="projets" class="section">
+            <div class="section-title">
+                <h2>01. PROJETS SÉLECTIONNÉS</h2>
+                <span>(2024 — 2026)</span>
+            </div>
+
+            <div class="project-grid">
+                <!-- Projet 1 -->
+                <article class="project-card">
+                    <div class="project-image">
+                        <div class="placeholder">PROJET 01</div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Identité & Site E-commerce</h3>
+                        <p class="tags">HTML / CSS / JavaScript</p>
+                    </div>
+                </article>
+
+                <!-- Projet 2 -->
+                <article class="project-card">
+                    <div class="project-image">
+                        <div class="placeholder">PROJET 02</div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Application Portfolio Brutaliste</h3>
+                        <p class="tags">React / GitHub Pages</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <hr class="divider">
+
+        <!-- À PROPOS & STYLE MIDINQUINZE (Clin d'œil "Inaptitudes / Ce que je fais") -->
+        <section id="about" class="section grid-2-col">
+            <div>
+                <h2>02. À PROPOS</h2>
+                <p>Passionné par le web design moderne et la typographie. J'aime créer des interfaces lisibles, rapides et sans fioritures superflues.</p>
+            </div>
+            
+            <div class="anti-list">
+                <h3>CE QUE JE NE FAIS PAS :</h3>
+                <ul>
+                    <li>✕ Les sites lents qui mettent 10 secondes à charger</li>
+                    <li>✕ Les interfaces surchargées d'animations inutiles</li>
+                    <li>✕ « Juste un petit changement de 5 secondes »</li>
+                </ul>
+            </div>
+        </section>
+
+        <hr class="divider">
+
+        <!-- FOOTER / CONTACT -->
+        <footer id="contact" class="section footer">
+            <h2>03. UN PROJET EN TÊTE ?</h2>
+            <a href="mailto:votre.email@exemple.com" class="email-link">votre.email@exemple.com</a>
+            
+            <div class="footer-bottom">
+                <p>© 2026 — Tous droits réservés.</p>
+                <div class="socials">
+                    <a href="https://github.com" target="_blank">GitHub</a>
+                    <a href="https://linkedin.com" target="_blank">LinkedIn</a>
+                </div>
+            </div>
+        </footer>
+    </main>
+
+</body>
+</html>
