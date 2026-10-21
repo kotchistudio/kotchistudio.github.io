@@ -3,97 +3,166 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mon Portfolio — Inspiré par Midi:Quinze</title>
+    <title>Kotchi Studio — Direction Artistique</title>
+    
+    <!-- Import des typographies : Host Grotesk et Space Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Host+Grotesk:ital,wght@0,300..800;1,300..800&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <!-- EN-TÊTE FIXE -->
-    <header class="header">
-        <div class="logo">VOTRE NOM.</div>
-        <nav class="nav">
-            <a href="#projets">Projets</a>
-            <a href="#about">À propos</a>
-            <a href="#contact">Contact</a>
-        </nav>
-    </header>
+    <!-- CONTAINER GLOBAL -->
+    <div class="site-wrapper">
 
-    <main>
-        <!-- HERO / PRESENTATION Brutaliste -->
-        <section class="hero">
-            <h1>Développeur Front-End & Designer web basé en France.</h1>
-            <p class="subtitle">Je conçois des sites épurés, rapides et axés sur l'expérience utilisateur.</p>
-        </section>
-
-        <hr class="divider">
-
-        <!-- GRILLE DE PROJETS -->
-        <section id="projets" class="section">
-            <div class="section-title">
-                <h2>01. PROJETS SÉLECTIONNÉS</h2>
-                <span>(2024 — 2026)</span>
+        <!-- HEADER -->
+        <header class="main-header">
+            <nav class="nav-left">
+                <a href="index.html" class="active">Accueil</a>
+                <a href="archives.html">Archives</a>
+                <a href="about.html">À propos</a>
+            </nav>
+            <div class="nav-right">
+                <a href="https://instagram.com" target="_blank">Instagram ↗</a>
+                <a href="https://linkedin.com" target="_blank">LinkedIn ↗</a>
             </div>
+        </header>
 
-            <div class="project-grid">
-                <!-- Projet 1 -->
-                <article class="project-card">
-                    <div class="project-image">
-                        <div class="placeholder">PROJET 01</div>
-                    </div>
-                    <div class="project-info">
-                        <h3>Identité & Site E-commerce</h3>
-                        <p class="tags">HTML / CSS / JavaScript</p>
-                    </div>
-                </article>
-
-                <!-- Projet 2 -->
-                <article class="project-card">
-                    <div class="project-image">
-                        <div class="placeholder">PROJET 02</div>
-                    </div>
-                    <div class="project-info">
-                        <h3>Application Portfolio Brutaliste</h3>
-                        <p class="tags">React / GitHub Pages</p>
-                    </div>
-                </article>
+        <!-- SECTION HERO (ESPACE IMAGE / VIDÉO) -->
+        <section class="hero-section">
+            <div class="hero-media">
+                <div class="media-placeholder">
+                    <span>ESPACE IMAGE OU VIDÉO DE PRÉSENTATION</span>
+                </div>
             </div>
         </section>
 
-        <hr class="divider">
+        <!-- SECTION SUR MOI (INTRO) -->
+        <section class="about-intro-section">
+            <div class="section-label">01 / PRÉSENTATION</div>
+            <p class="intro-text">
+                Directeur artistique passionné par le design graphique et la narration visuelle. 
+                Je crée des identités percutantes en explorant sans cesse de nouveaux outils et styles créatifs.
+            </p>
+        </section>
 
-        <!-- À PROPOS & STYLE MIDINQUINZE (Clin d'œil "Inaptitudes / Ce que je fais") -->
-        <section id="about" class="section grid-2-col">
-            <div>
-                <h2>02. À PROPOS</h2>
-                <p>Passionné par le web design moderne et la typographie. J'aime créer des interfaces lisibles, rapides et sans fioritures superflues.</p>
+        <!-- SECTION PROJETS (2 LIGNES DE 3 PROJETS) -->
+        <section class="featured-projects-section">
+            <div class="section-label">02 / PROJETS SÉLECTIONNÉS</div>
+
+            <div class="projects-grid-3col">
+                <!-- LIGNE 1 -->
+                <a href="projet-1.html" class="project-card">
+                    <div class="card-image"><div class="media-placeholder">PROJET 01</div></div>
+                    <div class="card-info">
+                        <h3>Nom du Projet 1</h3>
+                        <span>Direction Artistique / Branding</span>
+                    </div>
+                </a>
+
+                <a href="projet-2.html" class="project-card">
+                    <div class="card-image"><div class="media-placeholder">PROJET 02</div></div>
+                    <div class="card-info">
+                        <h3>Nom du Projet 2</h3>
+                        <span>Motion Design</span>
+                    </div>
+                </a>
+
+                <a href="projet-3.html" class="project-card">
+                    <div class="card-image"><div class="media-placeholder">PROJET 03</div></div>
+                    <div class="card-info">
+                        <h3>Nom du Projet 3</h3>
+                        <span>Design Print & Digital</span>
+                    </div>
+                </a>
+
+                <!-- LIGNE 2 -->
+                <a href="projet-4.html" class="project-card">
+                    <div class="card-image"><div class="media-placeholder">PROJET 04</div></div>
+                    <div class="card-info">
+                        <h3>Nom du Projet 4</h3>
+                        <span>Identité Visuelle</span>
+                    </div>
+                </a>
+
+                <a href="projet-5.html" class="project-card">
+                    <div class="card-image"><div class="media-placeholder">PROJET 05</div></div>
+                    <div class="card-info">
+                        <h3>Nom du Projet 5</h3>
+                        <span>Direction Créative</span>
+                    </div>
+                </a>
+
+                <a href="projet-6.html" class="project-card">
+                    <div class="card-image"><div class="media-placeholder">PROJET 06</div></div>
+                    <div class="card-info">
+                        <h3>Nom du Projet 6</h3>
+                        <span>Campagne 360°</span>
+                    </div>
+                </a>
             </div>
-            
-            <div class="anti-list">
-                <h3>CE QUE JE NE FAIS PAS :</h3>
-                <ul>
-                    <li>✕ Les sites lents qui mettent 10 secondes à charger</li>
-                    <li>✕ Les interfaces surchargées d'animations inutiles</li>
-                    <li>✕ « Juste un petit changement de 5 secondes »</li>
-                </ul>
+
+            <!-- BOUTON ARCHIVES -->
+            <div class="archive-btn-wrapper">
+                <a href="archives.html" class="btn-archive">Voir tous mes projets (Archives) ↗</a>
             </div>
         </section>
 
-        <hr class="divider">
+        <!-- SECTION COMPÉTENCES / PROFIL 360° -->
+        <section class="skills-section">
+            <div class="section-label">03 / EXPERTISES & COMPÉTENCES (PROFIL 360°)</div>
+            <div class="skills-grid">
+                <div class="skill-box">
+                    <h4>DIRECTION ARTISTIQUE</h4>
+                    <p>Conception d'univers visuels, branding, stratégie créative et storytelling pour marques.</p>
+                </div>
+                <div class="skill-box">
+                    <h4>MOTION DESIGN</h4>
+                    <p>Animation 2D/3D, visuels animés pour le web, contenus réseaux sociaux et vidéo.</p>
+                </div>
+                <div class="skill-box">
+                    <h4>PRINT & DIGITAL</h4>
+                    <p>Édition, typographie, affichage, design d'interface web (UI/UX) et supports imprimés.</p>
+                </div>
+            </div>
+        </section>
 
-        <!-- FOOTER / CONTACT -->
-        <footer id="contact" class="section footer">
-            <h2>03. UN PROJET EN TÊTE ?</h2>
-            <a href="mailto:votre.email@exemple.com" class="email-link">votre.email@exemple.com</a>
-            
+        <!-- FOOTER -->
+        <footer class="main-footer">
+            <div class="footer-top">
+                <div class="footer-col">
+                    <h3>Directeur artistique</h3>
+                    <p>& designer graphique, motion designer,<br>Print & Digital</p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Social</h4>
+                    <ul>
+                        <li><a href="https://instagram.com" target="_blank">Instagram ↗</a></li>
+                        <li><a href="https://linkedin.com" target="_blank">LinkedIn ↗</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <p>Téléphone : +33 X XX XX XX XX</p>
+                    <p>Mail : <a href="mailto:Kotchi.studio@gmail.com">Kotchi.studio@gmail.com</a></p>
+                </div>
+            </div>
+
             <div class="footer-bottom">
-                <p>© 2026 — Tous droits réservés.</p>
-                <div class="socials">
-                    <a href="https://github.com" target="_blank">GitHub</a>
-                    <a href="https://linkedin.com" target="_blank">LinkedIn</a>
+                <p>2026 © Kotchi.studio - Tous droits réservés</p>
+                <div class="legal-links">
+                    <a href="mentions-legales.html">Mentions légales</a>
+                    <span>•</span>
+                    <a href="cgv.html">CGV</a>
                 </div>
             </div>
         </footer>
-    </main>
+
+    </div>
 
 </body>
 </html>
