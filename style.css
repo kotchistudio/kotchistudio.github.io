@@ -28,7 +28,7 @@ body {
 
 h1, h2, h3, h4 {
     font-family: var(--font-title);
-    font-weight: 800; /* Bold percutant (Sharp / Host Grotesk) */
+    font-weight: 800;
     letter-spacing: -0.5px;
 }
 
@@ -38,6 +38,7 @@ h1, h2, h3, h4 {
     max-width: 1400px;
     margin: 0 auto;
     background-color: #ffffff;
+    overflow: hidden; /* Évite les débordements horizontaux */
 }
 
 /* HEADER NAVIGATION */
@@ -56,6 +57,7 @@ h1, h2, h3, h4 {
     text-decoration: none;
     margin-right: 20px;
     transition: opacity 0.2s;
+    display: inline-block;
 }
 
 .nav-right a {
@@ -89,6 +91,8 @@ h1, h2, h3, h4 {
     font-family: var(--font-mono);
     font-size: 0.85rem;
     color: #666;
+    text-align: center;
+    padding: 20px;
 }
 
 /* LABELS DE SECTION */
@@ -106,52 +110,53 @@ h1, h2, h3, h4 {
 }
 
 .intro-text {
-    font-size: clamp(1.5rem, 3vw, 2.3rem);
+    font-size: clamp(1.4rem, 3vw, 2.3rem);
     font-weight: 600;
     line-height: 1.3;
     letter-spacing: -0.5px;
     max-width: 1050px;
 }
 
-/* GRILLE DE PROJETS (3 COLONNES x 2 LIGNES) */
-.featured-projects-section {
+/* GRILLE DE PROJETS (ACCUEIL & ARCHIVES) */
+.featured-projects-section, .archive-gallery-section {
     padding: 40px 30px;
     border-bottom: 1.5px solid var(--border-color);
 }
 
-.projects-grid-3col {
+.projects-grid-3col, .archive-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 30px;
     margin-top: 20px;
 }
 
-.project-card {
+.project-card, .archive-card {
     text-decoration: none;
     color: var(--text-color);
     display: block;
 }
 
-.card-image .media-placeholder {
+.card-image .media-placeholder, .archive-media .media-placeholder {
     height: 280px;
     border: 1px solid var(--border-color);
     transition: transform 0.2s ease;
 }
 
-.project-card:hover .card-image .media-placeholder {
+.project-card:hover .card-image .media-placeholder,
+.archive-card:hover .archive-media .media-placeholder {
     transform: translateY(-4px);
 }
 
-.card-info {
+.card-info, .archive-info {
     margin-top: 12px;
 }
 
-.card-info h3 {
+.card-info h3, .archive-info h3 {
     font-size: 1.2rem;
     font-weight: 800;
 }
 
-.card-info span {
+.card-info span, .archive-info span {
     font-family: var(--font-mono);
     font-size: 0.8rem;
     color: #666;
@@ -207,92 +212,7 @@ h1, h2, h3, h4 {
     color: #444;
 }
 
-/* FOOTER */
-.main-footer {
-    padding: 40px 30px 20px 30px;
-    background-color: #ffffff;
-}
-
-.footer-top {
-    display: grid;
-    grid-template-columns: 2fr 1fr 1fr;
-    gap: 30px;
-    padding-bottom: 30px;
-    border-bottom: 1px solid #ddd;
-}
-
-.footer-col h3 {
-    font-size: 1.3rem;
-    margin-bottom: 5px;
-}
-
-.footer-col h4 {
-    font-size: 0.9rem;
-    font-family: var(--font-mono);
-    margin-bottom: 10px;
-    text-transform: uppercase;
-}
-
-.footer-col ul {
-    list-style: none;
-}
-
-.footer-col a {
-    color: var(--text-color);
-    text-decoration: none;
-}
-
-.footer-col a:hover {
-    text-decoration: underline;
-}
-
-.footer-bottom {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding-top: 20px;
-    font-size: 0.8rem;
-    font-family: var(--font-mono);
-    color: #666;
-}
-
-.legal-links a {
-    color: #666;
-    text-decoration: none;
-}
-
-.legal-links a:hover {
-    color: var(--text-color);
-}
-
-/* RESPONSIVE (MOBILES & TABLETTES) */
-@media (max-width: 1024px) {
-    .projects-grid-3col, .skills-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-    .footer-top {
-        grid-template-columns: 1fr;
-    }
-}
-
-@media (max-width: 640px) {
-    .projects-grid-3col, .skills-grid {
-        grid-template-columns: 1fr;
-    }
-    .main-header, .footer-bottom {
-        flex-direction: column;
-        gap: 15px;
-        align-items: flex-start;
-    }
-    .nav-right {
-        margin-left: 0;
-    }
-}
-
-/* ===================================
-   PAGE PROJET INDIVIDUEL
-   =================================== */
-
+/* PAGE PROJET INDIVIDUEL */
 .project-header-section {
     padding: 40px 30px 30px 30px;
     border-bottom: 1.5px solid var(--border-color);
@@ -305,10 +225,6 @@ h1, h2, h3, h4 {
     color: var(--text-color);
     text-decoration: none;
     margin-bottom: 25px;
-}
-
-.back-link:hover {
-    text-decoration: underline;
 }
 
 .project-title {
@@ -368,15 +284,6 @@ h1, h2, h3, h4 {
     margin-bottom: 30px;
 }
 
-.project-media-block img, 
-.project-media-grid-2col img {
-    width: 100%;
-    height: auto;
-    display: block;
-    border: 1px solid var(--border-color);
-}
-
-/* NAVIGATION PROJETS */
 .project-navigation {
     display: flex;
     justify-content: space-between;
@@ -392,107 +299,13 @@ h1, h2, h3, h4 {
     font-weight: 700;
 }
 
-.nav-btn:hover {
-    text-decoration: underline;
-}
-
-@media (max-width: 768px) {
-    .project-meta-grid, .project-media-grid-2col {
-        grid-template-columns: 1fr;
-    }
-    .project-navigation {
-        flex-direction: column;
-        gap: 15px;
-        align-items: flex-start;
-    }
-}
-/* ===================================
-   PAGE ARCHIVES (GALERIE VISUELLE)
-   =================================== */
-
-.archive-header-section {
-    padding: 50px 30px;
-    border-bottom: 1.5px solid var(--border-color);
-}
-
-.archive-title {
-    font-size: clamp(2.5rem, 5vw, 4.5rem);
-    font-weight: 800;
-    text-transform: uppercase;
-    margin-bottom: 10px;
-}
-
-.archive-subtitle {
-    font-family: var(--font-mono);
-    font-size: 0.9rem;
-    color: #666;
-}
-
-.archive-gallery-section {
-    padding: 40px 30px;
-    border-bottom: 1.5px solid var(--border-color);
-}
-
-/* Grille de 3 colonnes pour la galerie */
-.archive-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 30px;
-}
-
-.archive-card {
-    text-decoration: none;
-    color: var(--text-color);
-    display: block;
-}
-
-.archive-media .media-placeholder {
-    height: 320px;
-    border: 1px solid var(--border-color);
-    transition: transform 0.2s ease;
-}
-
-.archive-card:hover .archive-media .media-placeholder {
-    transform: translateY(-4px);
-}
-
-.archive-info {
-    margin-top: 12px;
-}
-
-.archive-info h3 {
-    font-size: 1.2rem;
-    font-weight: 800;
-}
-
-.archive-info span {
-    font-family: var(--font-mono);
-    font-size: 0.8rem;
-    color: #666;
-}
-
-@media (max-width: 1024px) {
-    .archive-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-}
-
-@media (max-width: 640px) {
-    .archive-grid {
-        grid-template-columns: 1fr;
-    }
-}
-
-/* ===================================
-   PAGE À PROPOS (ABOUT)
-   =================================== */
-
+/* PAGE ABOUT */
 .about-hero-section {
     padding: 50px 30px;
     border-bottom: 1.5px solid var(--border-color);
 }
 
-.about-title {
+.about-title, .archive-title {
     font-size: clamp(2.5rem, 5vw, 4.5rem);
     font-weight: 800;
     text-transform: uppercase;
@@ -500,7 +313,7 @@ h1, h2, h3, h4 {
 }
 
 .about-big-text {
-    font-size: clamp(1.4rem, 2.5vw, 2rem);
+    font-size: clamp(1.3rem, 2.5vw, 2rem);
     font-weight: 600;
     line-height: 1.35;
     max-width: 1000px;
@@ -517,6 +330,10 @@ h1, h2, h3, h4 {
 
 .about-col {
     padding: 40px 30px;
+}
+
+.about-col.border-left {
+    border-left: 1.5px solid var(--border-color);
 }
 
 .body-text {
@@ -562,12 +379,136 @@ h1, h2, h3, h4 {
     line-height: 1.6;
 }
 
+/* FOOTER */
+.main-footer {
+    padding: 40px 30px 20px 30px;
+    background-color: #ffffff;
+}
+
+.footer-top {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 30px;
+    padding-bottom: 30px;
+    border-bottom: 1px solid #ddd;
+}
+
+.footer-col h3 {
+    font-size: 1.3rem;
+    margin-bottom: 5px;
+}
+
+.footer-col h4 {
+    font-size: 0.9rem;
+    font-family: var(--font-mono);
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+
+.footer-col ul {
+    list-style: none;
+}
+
+.footer-col a {
+    color: var(--text-color);
+    text-decoration: none;
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 20px;
+    font-size: 0.8rem;
+    font-family: var(--font-mono);
+    color: #666;
+}
+
+.legal-links a {
+    color: #666;
+    text-decoration: none;
+}
+
+/* ===================================================
+   MEDIA QUERIES (RESPONSIVE TABLETTE & MOBILE)
+   =================================================== */
+
+/* TABLETTES & ÉCRANS MOYENS (max 1024px) */
+@media (max-width: 1024px) {
+    .projects-grid-3col, .archive-grid, .skills-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* PETITES TABLETTES & MOBILES LARGES (max 768px) */
 @media (max-width: 768px) {
+    body {
+        padding: 10px; /* Marges réduites sur écran mobile */
+    }
+
+    .main-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+        padding: 20px;
+    }
+
+    .nav-left, .nav-right {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .nav-left a, .nav-right a {
+        margin-right: 0;
+        margin-left: 0;
+    }
+
     .about-grid-2col {
         grid-template-columns: 1fr;
     }
+
     .about-col.border-left {
         border-left: none;
         border-top: 1.5px solid var(--border-color);
+    }
+
+    .project-meta-grid, .project-media-grid-2col {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-top {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+}
+
+/* MOBILES (max 500px) */
+@media (max-width: 500px) {
+    .projects-grid-3col, .archive-grid, .skills-grid {
+        grid-template-columns: 1fr; /* 1 seule colonne parfaite sur smartphone */
+    }
+
+    .media-placeholder {
+        height: 250px;
+    }
+
+    .hero-section, .about-intro-section, .featured-projects-section, 
+    .skills-section, .main-footer, .about-hero-section, 
+    .about-col, .project-header-section, .project-description-section, 
+    .project-gallery-section, .archive-gallery-section {
+        padding: 25px 15px; /* Marges intérieures plus compactes */
+    }
+
+    .project-navigation {
+        flex-direction: column;
+        gap: 15px;
+        align-items: flex-start;
     }
 }
